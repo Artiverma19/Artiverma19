@@ -13,11 +13,7 @@ I'm a B.Tech student in **Industrial Internet of Things (IIoT)** at USAR, GGSIPU
   </a>
 </p>
 
-📧 **Gmail:** artiverma19007@gmail.com
-
-## 📄 Resume
-
-Updated resume link coming soon.
+📧 **Gmail:** artiverma19007@gmail.com · 📄 [Resume (PDF)](./resume.pdf)
 
 ## 👩‍💻 About Me
 

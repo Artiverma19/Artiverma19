@@ -4,6 +4,18 @@
 
 I'm a B.Tech student in **Industrial Internet of Things (IIoT)** at USAR, GGSIPU, New Delhi (2024–2028). I enjoy building web experiences, exploring Generative AI, and creating practical solutions through technology.
 
+<p align="left">
+  <a href="https://www.linkedin.com/in/artiverma19">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/Artiverma19">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:artiverma19007@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
+
 ## 👩‍💻 About Me
 
 - 🎓 Pursuing B.Tech in IIoT at USAR, GGSIPU.
@@ -64,17 +76,6 @@ An AI-powered study assistant built to support learning and study-related tasks.
 A space-themed mobile game project.
 
 **Tech:** React Native, Expo, TypeScript.
-
-## 🤝 Connect With Me
-
-<p>
-  <a href="mailto:artiverma19007@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/Artiverma19">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
 
 ---
 

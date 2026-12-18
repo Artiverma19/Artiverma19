@@ -19,7 +19,7 @@ I'm a B.Tech student in **Industrial Internet of Things (IIoT)** at USAR, GGSIPU
 
 - 🎓 Pursuing B.Tech in IIoT at USAR, GGSIPU.
 - 🌐 Working on web development and the MERN stack.
-- 🤖 Exploring Generative AI, basic Agentic AI, and automation workflows.
+- 🤖 Exploring Generative AI, Agentic AI, and automation workflows.
 - 💡 Interested in building useful projects and continuously learning new technologies.
 
 ## 🛠️ Tech Stack

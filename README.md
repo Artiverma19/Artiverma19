@@ -65,13 +65,16 @@ A space-themed mobile game project.
 
 **Tech:** React Native, Expo, TypeScript.
 
-## 📊 GitHub Stats
+## 🤝 Connect With Me
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Artiverma19&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Artiverma19&layout=compact&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Artiverma19&theme=tokyonight)
+<p>
+  <a href="mailto:artiverma19007@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://github.com/Artiverma19">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
 ---
 

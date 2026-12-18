@@ -11,10 +11,9 @@ I'm a B.Tech student in **Industrial Internet of Things (IIoT)** at USAR, GGSIPU
   <a href="https://github.com/Artiverma19">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:artiverma19007@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
 </p>
+
+📧 **Gmail:** artiverma19007@gmail.com
 
 ## 👩‍💻 About Me
 
